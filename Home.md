@@ -1,0 +1,1 @@
+Whiffee writes: Due to my obtuseness and stupidity, there are naturally many occurrences of incompetence and outright falsity in my notebooks. In case some intelligent individual happens to see one of these and knows how to intelligently apply MMA to the posed problem, I would be grateful for an example or tip-off.
